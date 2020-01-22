@@ -8,3 +8,8 @@
 
 [google images](https://www.google.com/search?rlz=1C1CHBF_enIN862IN862&tbm=isch&sxsrf=ACYBGNRueIS6uYHgMUSHTVzdS1etlm0HYA:1579516897769&q=ladakh&chips=q:ladakh,g_1:leh:AUJxL6Tbiw0%3D&usg=AI4_-kS3JLj4w01-sk34Ri8WgeYUf8GMBA&sa=X&ved=0ahUKEwjTze78_pHnAhVcwzgGHUlAD3IQ4lYIKigA&biw=1280&bih=578&dpr=1.5)
 
+slno|place|date
+|----|----|----|
+|1.|dharwad|22/07/2014|
+|1.|dharwad|22/07/2014|
+
